@@ -1,0 +1,93 @@
+:root {
+  --tc-accent: #0d6efd;
+  --tc-accent-soft: #eef4ff;
+  --tc-hire-bg: #d1e7dd;
+  --tc-hire-text: #0f5132;
+  --tc-surface: #f8f9fa;
+}
+
+body {
+  background-color: var(--tc-surface);
+  color: #1f2937;
+}
+
+.tc-header {
+  background-color: #ffffff;
+}
+
+.tc-eyebrow {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--tc-accent);
+  margin-bottom: 0.25rem;
+}
+
+.tc-count-badge {
+  background-color: var(--tc-accent-soft);
+  color: #0b5ed7;
+  border: 1px solid #cfe2ff;
+  padding: 0.5rem 0.9rem;
+  border-radius: 999px;
+  font-size: 0.95rem;
+}
+
+.tc-search-input {
+  padding: 0.65rem 0.9rem;
+}
+
+.tc-form-card {
+  border: 1px solid #e5e7eb;
+  border-radius: 0.75rem;
+}
+
+.tc-error-text {
+  color: #dc3545;
+  font-size: 0.85rem;
+  margin-top: 0.25rem;
+  min-height: 1.1rem;
+}
+
+.tc-dev-card {
+  border: 1px solid #e5e7eb;
+  border-radius: 0.75rem;
+  transition:
+    transform 0.15s ease,
+    box-shadow 0.15s ease;
+}
+
+.tc-dev-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0.4rem 1rem rgba(0, 0, 0, 0.06);
+}
+
+.tc-skill-tag {
+  background-color: #f1f5f9;
+  color: #334155;
+  border: 1px solid #cbd5e1;
+  font-size: 0.78rem;
+  font-weight: 500;
+  padding: 0.2rem 0.55rem;
+  border-radius: 0.4rem;
+}
+
+/* Hire badge toggled via DOM classList */
+.hire-badge {
+  display: none;
+  background-color: var(--tc-hire-bg);
+  color: var(--tc-hire-text);
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 0.25rem 0.6rem;
+  border-radius: 999px;
+}
+
+.hire-badge.is-available {
+  display: inline-block;
+}
+
+.tc-footer {
+  background-color: #ffffff;
+}
